@@ -22,3 +22,9 @@ Teaching experiences
   * Undergad and grad students at Université de Montréal
   * Designed homework assignments and graded them
   * Held office hours to help students with the course content or the assignments
+
+* **Representation Learning**, Teaching Assistant
+  * IFT 6135 (Winter 2026) - class by Aaron Courville
+  * Class page: https://sites.google.com/view/ift6135b-h2026
+  * Designed homework assignments and graded them
+  * Held office hours to help students with the course content or the assignments
