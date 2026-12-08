@@ -28,3 +28,8 @@ Teaching experiences
   * Class page: https://sites.google.com/view/ift6135b-h2026
   * Designed homework assignments and graded them
   * Held office hours to help students with the course content or the assignments
+
+* **SpinalCordToolbox Tutorial**, Presentor
+  * SCT course 2024, 2025 and 2026
+  * Prepared course slide, data and hands on exercise
+  * Presented SCT functionalities related to MS  
